@@ -99,8 +99,7 @@ Experienced in working with enterprise applications and production environments,
 ## 🤝 Connect With Me
 
 - 💻 **GitHub:** [gudipatimanohar](https://github.com/gudipatimanohar)
-- 💼 **LinkedIn:** [Gudipati Manohar](https://www.linkedin.com/in/manohar-gudipati-0681021a1/)
-
+- 💼 **LinkedIn:** [Gudipati Manohar](https://www.linkedin.com/in/gudipti-manohar/)
 ---
 
 ⭐ *Building reliable infrastructure | Automating delivery | Improving operational efficiency*
