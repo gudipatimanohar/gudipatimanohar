@@ -8,34 +8,13 @@ Experienced in working with enterprise applications and production environments,
 
 ---
 
-## 🛠️ Professional Skills
+## **🛠️ Technical Skills**
 
-### ☁️ Cloud Platforms
-- AWS: EC2, VPC, IAM, S3, EBS, ELB, Auto Scaling, CloudWatch
-
-### ⚙️ DevOps & CI/CD
-- Jenkins, Git, GitHub, Maven, Nexus
-
-### 🐳 Containerization & Orchestration
-- Docker, Docker Compose, Docker Swarm
-- Kubernetes, KOPS, Helm
-
-### 🏗️ Infrastructure as Code
-- Terraform, Variables, Modules, Workspaces, Remote State
-
-### 📊 Monitoring & Observability
-- Prometheus, Grafana
-
-### 🐧 Operating Systems & Scripting
-- Linux, Ubuntu, Amazon Linux
-- Shell Scripting, Python
-
-### 🔧 Application & Production Support
-- Application Monitoring
-- Incident and Problem Management
-- Root Cause Analysis (RCA)
-- SLA Management
-- Production Troubleshooting
+- ☁️ **Cloud:** AWS (EC2, VPC, IAM, S3, EBS, ELB, Auto Scaling, CloudWatch)
+- ⚙️ **DevOps & CI/CD:** Jenkins, Git, GitHub, Maven, Nexus, Terraform
+- 🐳 **Containers & Orchestration:** Docker, Docker Compose, Docker Swarm, Kubernetes, KOPS, Helm
+- 💻 **Programming & Database:** Java, Core Java, Spring Boot, Spring MVC, JDBC, JSP, Servlets, REST APIs, Python, Shell Scripting, MySQL, Oracle SQL
+- 📊 **Monitoring, OS & Support:** Prometheus, Grafana, Linux, Ubuntu, Amazon Linux, Application Monitoring, Incident Management, Problem Management, RCA, SLA Management, Production Troubleshooting, Terraform Modules, Variables, Workspaces, Remote State
 
 ---
 
@@ -85,14 +64,6 @@ Experienced in working with enterprise applications and production environments,
 - 🚀 Application Deployment and Troubleshooting
 - 📊 Monitoring and Operational Reliability
 - 🔍 Root Cause Analysis and Incident Resolution
-
----
-
-## 📈 GitHub Activity
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=gudipatimanohar&show_icons=true&theme=transparent&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=gudipatimanohar&layout=compact&theme=transparent&hide_border=true)
 
 ---
 
