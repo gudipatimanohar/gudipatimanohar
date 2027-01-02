@@ -8,14 +8,12 @@ Skilled in building and managing deployment environments, automating infrastruct
 
 ---
 
-## 🛠️ Technical Skills
-
-- ☁️ **Cloud:** AWS (EC2, VPC, IAM, S3, EBS, ELB, Auto Scaling, CloudWatch)
-- ⚙️ **DevOps & CI/CD:** Jenkins, Git, GitHub, Maven, Nexus, Terraform
-- 🐳 **Containers & Orchestration:** Docker, Docker Compose, Docker Swarm, Kubernetes, KOPS, Helm
-- 💻 **Programming & Database:** Java, Core Java, Spring Boot, Spring MVC, JDBC, JSP, Servlets, REST APIs, Python, Shell Scripting, MySQL, Oracle SQL
-- 📊 **Monitoring, OS & Support:** Prometheus, Grafana, Linux, Ubuntu, Amazon Linux, Application Monitoring, Incident Management, Problem Management, RCA, SLA Management, Production Troubleshooting
-
+🛠️ Technical Skills
+- ☁️ Cloud: AWS (EC2, VPC, IAM, S3, EBS, ELB, Auto Scaling, CloudWatch)
+- ⚙️ DevOps & CI/CD: Jenkins, Git, GitHub, Maven, Nexus, Terraform
+- 🐳 Containers & Orchestration: Docker, Docker Compose, Docker Swarm, Kubernetes, KOPS, Helm
+- 💻 Programming & Database: Java, Core Java, Spring Boot, Spring MVC, JDBC, JSP, Servlets, REST APIs, Python, Shell Scripting, MySQL, Oracle SQL
+- 📊 Monitoring, OS & Support: Prometheus, Grafana, Linux, Ubuntu, Amazon Linux, Application Monitoring, Incident Management, Problem Management, RCA, SLA Management, Production Troubleshooting, Terraform Modules, Variables, Workspaces, Remote State
 ---
 
 ## 🚀 Key Projects
