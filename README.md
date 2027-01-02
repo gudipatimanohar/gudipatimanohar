@@ -13,6 +13,19 @@ IT professional with **4+ years of experience in Application Support and DevOps*
 - 🗄️ **Database:** MySQL, Oracle SQL
 - 📊 **Monitoring & Support:** Prometheus, Grafana, Linux, Application Monitoring, Incident Management, RCA, SLA Management
 
+## 💼 Professional Experience
+
+**Application Support & DevOps | 4+ Years Experience**
+
+- ⚙️ Managed application deployments and supported CI/CD processes using Jenkins.
+- ☁️ Worked with AWS services including EC2, S3, VPC, IAM and CloudWatch.
+- 🐳 Worked on Docker containerization and Kubernetes deployments.
+- 🏗️ Automated infrastructure provisioning and configuration using Terraform.
+- 🔧 Handled production incidents, troubleshooting, monitoring and root cause analysis.
+- 📊 Monitored application performance and availability using monitoring tools.
+- 💻 Worked with Java applications, Spring Boot, SQL and application troubleshooting.
+- 🛠️ Managed incidents, service requests, SLA tracking and production support activities.
+
 ## 🚀 Featured Projects
 
 **🐳 Docker Web Application – Kubernetes**
